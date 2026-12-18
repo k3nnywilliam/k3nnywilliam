@@ -60,9 +60,8 @@ I hold a Master’s degree in Information Technology from the University of Sout
 
 ## Connect With Me
 
-[![X (Twitter)](https://img.shields.io/badge/Follow%20on%20X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ozymandiastales)
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kennyallau/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:k3nnywilliam@proton.me)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com//@pushtomaster)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com//@wildlearningmachine)
 
 <!-- [![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=k3nnywilliam&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats) -->
