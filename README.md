@@ -5,7 +5,12 @@
 </div>
 
 
-Hi, my name is Kenny, I'm a Full-Stack Developer and Systems Architect with over 10 years of experience delivering scalable web applications, backend systems and automated deployment pipelines. Proficient in Python, R, JavaScript, and many more, I have  designed and implemented data-driven dashboards, computer vision systems, and real-time recognition platforms for clients worldwide. Holds a Master’s in Information Technology from the University of South Australia and has completed professional certifications in AI and data science, combining academic expertise with practical engineering to deliver reliable, future-ready solutions.
+
+Hi, I’m Kenny, a Software & Systems Architect with over 10 years of experience designing and building scalable applications, backend systems, and automated deployment platforms.
+
+My technical expertise spans Python, R, JavaScript, Go, and C++, with a strong focus on software architecture, systems engineering, and infrastructure automation. I have designed and delivered enterprise software solutions, developer platforms, and real-time computer vision applications for international clients.
+
+I hold a Master’s degree in Information Technology from the University of South Australia. With a background in both research and software engineering, I focus on solving complex technical challenges and building reliable, high-performance systems that bridge research, innovation, and practical engineering.
 
 
 ## Interests:
